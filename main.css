@@ -179,7 +179,7 @@ body {
 .hero {
     height: 100vh;
     min-height: 600px;
-    background: url('/images/bg2.jpg') center center / cover no-repeat;
+    background: url('images/bg2.jpg') center center / cover no-repeat;
     position: relative;
     display: flex;
     align-items: center;
@@ -1113,7 +1113,7 @@ section {
         font-size: 0.75em;
     }
 }
-/* ========== АКЦИИ ========== */
+/*  АКЦИИ */
 .events-page {
     padding: 100px 0 80px;
 }
@@ -1182,7 +1182,7 @@ section {
     transform: scale(1.05);
 }
 
-/* ========== ДИАЛОГОВЫЕ ОКНА ========== */
+/* ДИАЛОГОВЫЕ ОКНА */
 .event-dialog {
     border: none;
     border-radius: 20px;
@@ -1249,7 +1249,7 @@ section {
     padding: 12px 30px;
 }
 
-/* ========== АДАПТИВ ========== */
+/*  АДАПТИВ */
 @media (max-width: 768px) {
     .events-grid {
         grid-template-columns: 1fr;
