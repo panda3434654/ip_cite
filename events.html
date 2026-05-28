@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kate Nails — Маникюр на дому</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+        integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog=="
+        crossorigin="lv" />
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+   <!--кнопка откр меню-->
+    <button class="nav-btn open-btn">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!--меню-->
+    <div class="nav nav-black">
+        <div class="nav nav-pink">
+            <div class="nav nav-white">
+                <button class="nav-btn close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+
+                <img src="/images/logo.png" alt="Kate Nails" class="logo logo-menu">
+
+                <ul class="menu-list">
+                    <li><a href="index.html#home">Главная</a></li>
+                    <li><a href="index.html#services">Услуги</a></li>
+                    <li><a href="price.html">Прайс</a></li>
+                    <li><a href="events.html">Акции</a></li>
+                    <li><a href="portfolio.html">Портфолио</a></li>
+                    <li><a href="index.html#contacts">Контакты</a></li>
+                    <li><a href="index.html#booking">Запись</a></li>
+                </ul>
+
+                <!--соцсети-->
+                <div class="menu-socials">
+                    <a href="https://t.me/djanchik_nails" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="https://vk.com/" target="_blank"><i class="fab fa-vk"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <!-- ОСНОВН КОНТЕНТ-->
+    <main class="events-page">
+        <div class="container">
+            
+            <div class="page-header">
+                <h1 class="page-title">Акции и спецпредложения</h1>
+                <p class="page-subtitle">Выгодные предложения для моих клиентов</p>
+            </div>
+
+            <!-- Сетка карточек акций -->
+            <div class="events-grid">
+                
+                <div class="event-card">
+                    <div class="event-icon">🌸</div>
+                    <h3>Скидка 20% на первое посещение</h3>
+                    <p>Приходите ко мне впервые и получите скидку на любую услугу.</p>
+                    <a href="#modal1" class="event-btn">Подробнее</a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-icon">👥</div>
+                    <h3>Приведи подругу — скидка 15%</h3>
+                    <p>Приходите вдвоём и обе получаете скидку на маникюр.</p>
+                    <a href="#modal2" class="event-btn">Подробнее</a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-icon">🎂</div>
+                    <h3>Именинникам — подарок</h3>
+                    <p>В день рождения и неделю после — дизайн на 2 ногтя в подарок.</p>
+                    <a href="#modal3" class="event-btn">Подробнее</a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-icon">📸</div>
+                    <h3>Отзыв за скидку</h3>
+                    <p>Оставьте отзыв с фото и получите скидку 10%.</p>
+                    <a href="#modal4" class="event-btn">Подробнее</a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-icon">💍</div>
+                    <h3>Свадебный маникюр</h3>
+                    <p>Пакет «Невеста»: маникюр + педикюр + дизайн со скидкой 25%.</p>
+                    <a href="#modal5" class="event-btn">Подробнее</a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-icon">🎟️</div>
+                    <h3>Подарочные сертификаты</h3>
+                    <p>Идеальный подарок для близких. Сертификаты на любую сумму.</p>
+                    <a href="#modal6" class="event-btn">Подробнее</a>
+                </div>
+            </div>
+
+            <div class="booking-call">
+                ✨ Записывайтесь на удобное время и забирайте свои бонусы! ✨
+            </div>
+        </div>
+    </main>
+
+    <!-- МОДАЛЬНЫЕ ОКНА-->
+
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close-btn">&times;</a>
+            <h3>🌸 Скидка 20% на первое посещение</h3>
+            <p><strong>Условия:</strong> Если вы у меня впервые — добро пожаловать! Скидка действует на любую услугу: маникюр с покрытием, наращивание, дизайн. Не распространяется на снятие покрытия.</p>
+            <p><strong>Как получить:</strong> Просто запишитесь и скажите, что вы новый клиент! Акция действует постоянно.</p>
+            <p><em>Скидка не суммируется с другими акциями, но можно использовать бонусы по программе лояльности.</em></p>
+            <a href="index.html#booking" class="modal-btn">Записаться</a>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close-btn">&times;</a>
+            <h3>👥 Приведи подругу — скидка 15%</h3>
+            <p><strong>Условия:</strong> Приходите вдвоём — и обе получаете скидку 15% на любую услугу. Отличный повод провести время вместе и обновить маникюр!</p>
+            <p><strong>Важно:</strong> Акция действует каждый день, кроме праздничных дней. Предупредите меня заранее, чтобы зарезервировать время для двоих.</p>
+            <p>Скидка не суммируется с другими предложениями.</p>
+            <a href="index.html#booking" class="modal-btn">Записаться вдвоём</a>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close-btn">&times;</a>
+            <h3>🎂 Именинникам — подарок</h3>
+            <p><strong>Подарок:</strong> В день рождения и в течение 7 дней после — дизайн на 2 ногтя бесплатно! Можно выбрать любой дизайн: френч, стемпинг, втирку или авторскую роспись.</p>
+            <p><strong>Активация:</strong> Акция действует при записи на маникюр с покрытием или наращивание. Не забудьте предупредить меня о празднике (по желанию — при наличии документа, подтверждающего дату рождения).</p>
+            <a href="index.html#booking" class="modal-btn">Записаться на маникюр</a>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close-btn">&times;</a>
+            <h3>📸 Отзыв за скидку 10%</h3>
+            <p><strong>Как получить:</strong> Оставьте отзыв о моей работе в Instagram или VK с фото вашего маникюра и отметкой моего аккаунта — и получите скидку 10% на следующее посещение.</p>
+            <p><strong>Требования:</strong> Отзыв должен быть с фото работы, содержать не менее 3 предложений. Скидка суммируется с другими акциями (кроме персональных)!</p>
+            <p>Отправьте скриншот отзыва в Telegram, и я зафиксирую вашу скидку.</p>
+            <a href="index.html#booking" class="modal-btn">Написать в Telegram</a>
+        </div>
+    </div>
+
+    <div id="modal5" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close-btn">&times;</a>
+            <h3>💍 Свадебный маникюр — скидка 25%</h3>
+            <p><strong>Для невест:</strong> Готовитесь к свадьбе? Для вас действует специальный пакет: маникюр + педикюр + дизайн со стразами/лепкой со скидкой 25%.</p>
+            <p><strong>Важно:</strong> Приглашаю на консультацию за 2 недели до свадьбы — подберём идеальный дизайн под ваш образ. Действует при предъявлении приглашения на свадьбу или свидетельства о браке.</p>
+            <a href="index.html#booking" class="modal-btn">Записаться на свадебный look</a>
+        </div>
+    </div>
+
+    <div id="modal6" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close-btn">&times;</a>
+            <h3>🎟️ Подарочные сертификаты</h3>
+            <p><strong>Идеальный подарок:</strong> Подарочный сертификат в Kate Nails — это оригинальный вариант! Номинал на выбор: от 1000 до 10000 рублей.</p>
+            <p><strong>Условия:</strong> Сертификат можно применить на любые услуги: маникюр, педикюр, наращивание, дизайн, спа-уход. Срок действия — 6 месяцев. Оформление электронное или физическая открытка.</p>
+            <p>Дарите красоту с любовью!</p>
+            <a href="index.html#booking" class="modal-btn">Заказать сертификат</a>
+        </div>
+    </div>
+    <!-- подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Kate Nails. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
